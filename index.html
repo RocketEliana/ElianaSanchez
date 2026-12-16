@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliana Sánchez Campesino · Desarrolladora de aplicaciones</title>
+<meta name="description" content="Eliana Sánchez Campesino, desarrolladora de aplicaciones multiplataforma: Android con Kotlin y backend con PHP, Symfony y Odoo.">
+<meta name="theme-color" content="#0c1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c1220; --panel:#121a2c; --ink:#d3dcec; --muted:#8190ab; --line:#1f2b44; --accent:#2ef2c0; --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --serif:Georgia,"Times New Roman",serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;position:relative;background:var(--bg);color:var(--ink);font:1rem/1.7 var(--sans)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(1.2rem,4vw,3.5rem)}
+nav.bar{position:sticky;top:0;z-index:5;background:rgba(12,18,32,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:1rem}
+.logo{font-family:var(--mono);font-size:1.15rem;text-decoration:none;letter-spacing:.02em}
+.links{display:flex;gap:1.6rem;align-items:center}
+.links a{text-decoration:none;color:var(--muted);font-size:.95rem}
+.links a:hover{color:var(--ink)}
+.pill{border:1px solid var(--accent);color:var(--ink)!important;padding:.4rem 1.1rem;border-radius:999px}
+.pill:hover{background:var(--accent);color:#03150f!important}
+@media(max-width:700px){.links a:not(.pill){display:none}}
+.hero{padding:6rem 0 4rem;border-bottom:1px solid var(--line)}
+.kicker{font-family:var(--mono);color:var(--accent);font-size:.9rem;margin:0 0 1.4rem;letter-spacing:.04em}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.08;margin:0 0 1.6rem;max-width:16em}
+.lead{color:var(--muted);font-size:1.2rem;max-width:42em;margin:0 0 2.2rem}
+.btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid var(--accent);cursor:pointer;font:inherit;font-weight:600;color:var(--ink);background:none}
+.btn.fill{background:var(--accent);color:#03150f}
+.btn:hover{filter:brightness(1.12)}
+section{padding:5rem 0 1rem}
+.label{font-family:var(--mono);color:var(--accent);font-size:.9rem;margin:0 0 .9rem;letter-spacing:.04em}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,4vw,3rem);line-height:1.15;margin:0 0 1rem;max-width:22em}
+.sub{color:var(--muted);max-width:52em;margin:0 0 2.2rem}
+.panel{background:rgba(18,26,44,.88);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:2rem}
+.panel h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;margin:0 0 .3rem}
+.meta{font-family:var(--mono);color:var(--muted);font-size:.92rem;margin:0 0 1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin:1.6rem 0}
+.mini{border:1px solid var(--line);border-radius:10px;padding:1.2rem}
+.mini h4{margin:0 0 .4rem;font-family:var(--serif);font-weight:400;font-size:1.15rem}
+.mini p{margin:0;color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1.2rem 0 0;list-style:none}
+.tags li{font-family:var(--mono);border:1px solid var(--line);border-radius:999px;padding:.2rem .85rem;font-size:.88rem;color:var(--muted)}
+.job ul{padding-left:1.2rem;margin:1rem 0 0}
+.job li{margin:.5rem 0}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:1.1rem 0}
+.track{display:flex;gap:3rem;width:max-content;animation:slide 30s linear infinite;font-family:var(--mono);font-size:1.5rem;color:var(--muted)}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}}
+.doc{display:flex;gap:1.4rem;align-items:flex-start;flex-wrap:wrap}
+blockquote{margin:0;font-family:var(--serif);font-size:1.4rem;line-height:1.45;max-width:30em}
+blockquote footer{font:.92rem var(--sans);color:var(--muted);margin-top:1rem}
+.cta{text-align:center;padding:6rem 0 5rem}
+.cta h2{margin-inline:auto}
+.cta .btns{justify-content:center}
+footer.end{border-top:1px solid var(--line);padding:1.6rem 0;color:var(--muted);font-size:.9rem}
+footer.end .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.bg{position:fixed;inset:0;z-index:-1;background:var(--bg)}
+.bg::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(150,175,230,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(150,175,230,.05) 1px,transparent 1px);background-size:64px 64px}
+.hero .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;max-width:240px}}
+.portrait{margin:0;position:relative}
+.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--accent);border-radius:14px;opacity:.7}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:14px;filter:saturate(.95) contrast(1.02)}
+.cur{animation:blink 1.9s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cur{animation:none}}
+.btn{font-family:var(--mono);font-size:.92rem}.btn.fill{box-shadow:0 0 24px rgba(46,242,192,.25)}
+.term{background:rgba(8,13,24,.95);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 0 40px rgba(46,242,192,.08)}
+.term-bar{display:flex;align-items:center;gap:7px;padding:.7rem 1rem;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#2a3a3d}.term-bar i:first-child{background:#ff6b6b}.term-bar i:nth-child(2){background:#ffcf5c}.term-bar i:nth-child(3){background:#2ef2c0}
+.term-bar span{margin-left:.6rem}
+.term pre{margin:0;padding:1.6rem clamp(1rem,3vw,2.2rem);overflow-x:auto;font:400 clamp(.82rem,1.6vw,1.15rem)/1.9 var(--mono)}
+.term b{font-weight:400}.term .ln{display:block;white-space:pre}
+.k{color:#6ea8ff}.v{color:#d3dcec}.p{color:#6b8587}.o{color:#9fd8ff}.s{color:#2ef2c0;text-shadow:0 0 12px rgba(46,242,192,.35)}.b{color:#ffb86b}
+.cur2{color:var(--accent);animation:blink 1.9s steps(1) infinite}
+.js .term .ln{opacity:0;transform:translateX(-8px);transition:opacity .35s,transform .35s}
+.js .term .ln.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.cur2{animation:none}.js .term .ln{opacity:1;transform:none}}
+.term .g{color:var(--accent);text-shadow:0 0 12px rgba(46,242,192,.4)}.term .t{color:#c3cfe4}.term .y{color:#ffd84d;text-shadow:0 0 12px rgba(255,216,77,.4)}
+.term{position:relative}.term::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+.edu{font-family:var(--mono);font-size:.95rem;color:var(--accent);margin:-.8rem 0 2rem;max-width:44em;line-height:1.6}
+.logo.typing::after{content:"▍";margin-left:2px;color:var(--accent);animation:blink 1.9s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){.logo.typing::after{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<nav class="bar" aria-label="Principal"><div class="wrap">
+  <a class="logo" href="#">Eliana Sánchez</a>
+  <div class="links"><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#stack">Stack</a><a href="#referencia">Referencia</a><a class="pill" href="#contacto">Contacto</a></div>
+</div></nav>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+  <p class="kicker">&gt; 00 // desarrolladora de aplicaciones multiplataforma</p>
+  <h1>Apps Android y sistemas web, construidos con criterio.</h1>
+  <p class="lead">Desarrollo en Kotlin para Android y en PHP con Symfony para el backend. He trabajado integrando Symfony con Odoo en un equipo real, y mi proyecto de fin de ciclo es una app Android con arquitectura MVVM y Supabase.</p>
+  <p class="edu">Técnico Superior en Desarrollo de Aplicaciones Multiplataforma · IES Julián Marías, Valladolid</p>
+  <div class="btns"><a class="btn fill" href="#proyectos">Ver proyectos</a><a class="btn" href="assets/CV_Eliana_Sanchez.pdf" download>Descargar CV</a></div>
+  </div>
+  <figure class="portrait"><img src="assets/foto.jpg" alt="Retrato de Eliana Sánchez Campesino" width="369" height="409"></figure>
+</div></div>
+
+<section id="proyectos"><div class="wrap">
+  <p class="label">01 // Proyectos</p>
+  <h2>Q-Como: decide mejor lo que comes con un gesto.</h2>
+  <p class="sub">Proyecto de fin de ciclo · Desarrollo de Aplicaciones Multiplataforma · IES Julián Marías · 2026</p>
+  <article class="panel">
+    <h3>App Android de escaneo de alimentos</h3>
+    <p class="meta">Kotlin · Jetpack Compose · MVVM · Supabase · Open Food Facts</p>
+    <p>Apuntas la cámara al código de barras de un producto y la app muestra su Nutri-Score, su Green-Score, las calorías, los ingredientes, los alérgenos y el nivel de procesamiento. Los datos vienen de Open Food Facts, y la app devuelve valor a esa base abierta: si un producto no existe o tiene errores, el usuario lo añade o lo corrige sin salir de la aplicación.</p>
+    <div class="grid">
+      <div class="mini"><h4>Escaneo en tiempo real</h4><p>CameraX y ML Kit leen el código y la ficha del producto se obtiene al momento.</p></div>
+      <div class="mini"><h4>Colaboración</h4><p>Alta y corrección de productos en Open Food Facts mediante una función de Postgres con pg_net. Las credenciales se guardan cifradas en Supabase Vault y nunca llegan al cliente.</p></div>
+      <div class="mini"><h4>Gamificación</h4><p>Puntos, niveles y ranking con animaciones Lottie. La mascota, Bob, reacciona según la calidad nutricional.</p></div>
+    </div>
+    <p>Arquitectura MVVM con dos servicios independientes: Supabase (autenticación, PostgreSQL y seguridad por filas) para los datos del usuario y Open Food Facts para los productos. Incluye favoritos con filtros y gestión de errores ante productos inexistentes o falta de conexión.</p>
+    <ul class="tags" aria-label="Tecnologías"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>CameraX</li><li>ML Kit</li><li>Supabase Auth</li><li>PostgreSQL</li><li>Row Level Security</li><li>Lottie</li></ul>
+    <div class="btns" style="margin-top:1.6rem"><a class="btn fill" href="https://github.com/RocketEliana/Q-Como" target="_blank" rel="noopener">Ver el código en GitHub</a></div>
+  </article>
+</div></section>
+
+<section id="experiencia"><div class="wrap">
+  <p class="label">02 // Experiencia y formación</p>
+  <h2>Prácticas en un equipo de desarrollo web y ERP.</h2>
+  <article class="panel job">
+    <h3>Desarrolladora en prácticas · Cosmo Media</h3>
+    <p class="meta">Sept. – dic. 2026 · Valladolid</p>
+    <p>Backend con PHP y Symfony, e integración y personalización entre Symfony y Odoo.</p>
+    <ul>
+      <li>Desarrollé una aplicación CRUD diseñada para escalar y gestionar múltiples tipos de objetos.</li>
+      <li>Trabajé en integraciones con servicios externos mediante webhooks y tareas cron.</li>
+      <li>Usé Docker para mantener un entorno local consistente y reproducible.</li>
+      <li>Participé en el análisis de requisitos y en los despliegues.</li>
+      <li>Colaboré a diario con Git y Jira siguiendo el flujo del equipo.</li>
+    </ul>
+  </article>
+  <article class="panel job" style="margin-top:1.2rem">
+    <h3>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (CFGS)</h3>
+    <p class="meta">IES Julián Marías · Valladolid · 2023 – 2026</p>
+    <p>Ciclo formativo de grado superior centrado en el desarrollo de aplicaciones móviles, web y de gestión. Proyecto de fin de ciclo: Q-Como, una app Android con Kotlin, MVVM y Supabase.</p>
+  </article>
+</div></section>
+
+<section id="stack"><div class="wrap">
+  <p class="label">03 // Stack</p>
+  <h2>Herramientas con las que trabajo.</h2>
+  <div class="term" id="term" role="img" aria-label="Stack: móvil con Kotlin, Java, Android y Jetpack Compose; backend con PHP, Symfony, Odoo, SQL y PostgreSQL; herramientas con Docker, Git, Jira, Linux y Supabase.">
+    <div class="term-bar"><i></i><i></i><i></i><span>terminal</span></div>
+    <pre aria-hidden="true"><code><span class="ln"><b class="g">eliana@portfolio</b><b class="p">:</b><b class="o">~</b><b class="p">$</b> <span id="cmd">stack --list</span></span>
+<span class="ln"> </span>
+<span class="ln"><b class="g">movil         </b><b class="t">Kotlin · Java · Android · Jetpack Compose</b></span>
+<span class="ln"><b class="g">backend       </b><b class="t">PHP · Symfony · Odoo · SQL · PostgreSQL</b></span>
+<span class="ln"><b class="g">herramientas  </b><b class="t">Docker · Git · Jira · Linux · Supabase</b></span>
+<span class="ln"> </span>
+<span class="ln"><b class="g">eliana@portfolio</b><b class="p">:</b><b class="o">~</b><b class="p">$</b> <b class="cur2">█</b></span></code></pre>
+  </div>
+</div></section>
+
+<section id="referencia"><div class="wrap">
+  <p class="label">04 // Referencia</p>
+  <h2>Lo que dice quien supervisó mi trabajo.</h2>
+  <div class="panel doc">
+    <blockquote>«Su actitud ha sido responsable y colaboradora en todo momento. La recomiendo sin reservas para cualquier puesto relacionado con el desarrollo de software.»
+      <footer>Responsable del Departamento de Desarrollo, Cosmo Media S.L.</footer>
+    </blockquote>
+    <!-- Opcional, con permiso del firmante y sin su teléfono ni correo en el PDF:
+    <a class="btn" href="assets/carta-recomendacion.pdf" download>Ver carta completa (PDF)</a> -->
+    <p class="meta">Carta de recomendación completa disponible bajo petición.</p>
+  </div>
+</div></section>
+
+<section id="contacto" class="cta"><div class="wrap">
+  <p class="label">05 // Contacto</p>
+  <h2>¿Hablamos? Busco mi primer puesto como desarrolladora.</h2>
+  <div class="btns">
+    <a class="btn fill" href="mailto:sanchezeliana395@gmail.com">Escribirme un correo</a>
+    <button class="btn" type="button" id="copy">Copiar correo</button>
+    <a class="btn" href="https://www.linkedin.com/in/eliana-sanchez-campesino-16a837227/">LinkedIn</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap"><span>© 2026 Eliana Sánchez Campesino</span><span>Valladolid, España</span></div></footer>
+
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this;
+  try{
+    navigator.clipboard.writeText('sanchezeliana395@gmail.com').then(function(){b.textContent='Correo copiado';setTimeout(function(){b.textContent='Copiar correo'},2000)});
+  }catch(e){b.textContent='sanchezeliana395@gmail.com'}
+});
+document.documentElement.classList.add('js');
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(function(){
+  var l=document.querySelector('.logo');
+  if(rm||!l)return;
+  var full=l.textContent;l.setAttribute('aria-label',full);
+  l.style.display='inline-block';l.style.minWidth=l.offsetWidth+'px';
+  l.textContent='';l.classList.add('typing');
+  var i=0;setTimeout(function t(){l.textContent=full.slice(0,++i);if(i<full.length)setTimeout(t,130);},500);
+})();
+(function(){
+  var t=document.getElementById('term');if(!t)return;
+  var lines=t.querySelectorAll('.ln'),cmd=document.getElementById('cmd');
+  if(rm||!('IntersectionObserver' in window)){lines.forEach(function(l){l.classList.add('on')});return;}
+  var full=cmd.textContent;cmd.textContent='';
+  var cur=document.createElement('b');cur.className='cur2';cur.textContent='█';cur.style.animation='none';
+  function out(n){
+    if(n>=lines.length)return;
+    lines[n].classList.add('on');
+    setTimeout(function(){out(n+1)},lines[n].textContent.trim()===''?0:260);
+  }
+  function type(i){
+    cmd.textContent=full.slice(0,i);
+    if(i<full.length){setTimeout(function(){type(i+1)},90+Math.random()*90);}
+    else{setTimeout(function(){cur.remove();out(1);},700);}
+  }
+  function start(){lines[0].classList.add('on');lines[0].appendChild(cur);setTimeout(function(){type(1)},500);}
+  new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();start();}},{threshold:.5}).observe(t);
+})();
+</script>
+</body>
+</html>
