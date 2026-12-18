@@ -99,7 +99,7 @@ footer.end .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1
   <div>
   <p class="kicker">&gt; 00 // desarrolladora de aplicaciones multiplataforma</p>
   <h1>Apps Android y sistemas web, construidos con criterio.</h1>
-  <p class="lead">Desarrollo en Kotlin para Android y en PHP con Symfony para el backend. He trabajado integrando Symfony con Odoo en un equipo real, y mi proyecto de fin de ciclo es una app Android con arquitectura MVVM y Supabase.</p>
+  <p class="lead">Desarrollo en Kotlin para Android y en PHP con Symfony para el backend. He hecho prácticas en un equipo real integrando Symfony con Odoo, y mi proyecto de fin de ciclo es una app Android con arquitectura MVVM y Supabase.</p>
   <p class="edu">Técnico Superior en Desarrollo de Aplicaciones Multiplataforma · IES Julián Marías, Valladolid</p>
   <div class="btns"><a class="btn fill" href="#proyectos">Ver proyectos</a><a class="btn" href="assets/CV_Eliana_Sanchez.pdf" download>Descargar CV</a></div>
   </div>
@@ -108,11 +108,12 @@ footer.end .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1
 
 <section id="proyectos"><div class="wrap">
   <p class="label">01 // Proyectos</p>
-  <h2>Q-Como: decide mejor lo que comes con un gesto.</h2>
-  <p class="sub">Proyecto de fin de ciclo · Desarrollo de Aplicaciones Multiplataforma · IES Julián Marías · 2026</p>
+  <h2>Mis proyectos.</h2>
+  <p class="sub">Una app Android y una herramienta de gestión interna.</p>
+
   <article class="panel">
-    <h3>App Android de escaneo de alimentos</h3>
-    <p class="meta">Kotlin · Jetpack Compose · MVVM · Supabase · Open Food Facts</p>
+    <h3>Q-Como · App Android de escaneo de alimentos</h3>
+    <p class="meta">Proyecto de fin de ciclo · IES Julián Marías · 2026 · Kotlin · Jetpack Compose · MVVM · Supabase · Open Food Facts</p>
     <p>Apuntas la cámara al código de barras de un producto y la app muestra su Nutri-Score, su Green-Score, las calorías, los ingredientes, los alérgenos y el nivel de procesamiento. Los datos vienen de Open Food Facts, y la app devuelve valor a esa base abierta: si un producto no existe o tiene errores, el usuario lo añade o lo corrige sin salir de la aplicación.</p>
     <div class="grid">
       <div class="mini"><h4>Escaneo en tiempo real</h4><p>CameraX y ML Kit leen el código y la ficha del producto se obtiene al momento.</p></div>
@@ -120,21 +121,30 @@ footer.end .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1
       <div class="mini"><h4>Gamificación</h4><p>Puntos, niveles y ranking con animaciones Lottie. La mascota, Bob, reacciona según la calidad nutricional.</p></div>
     </div>
     <p>Arquitectura MVVM con dos servicios independientes: Supabase (autenticación, PostgreSQL y seguridad por filas) para los datos del usuario y Open Food Facts para los productos. Incluye favoritos con filtros y gestión de errores ante productos inexistentes o falta de conexión.</p>
+    <p><strong>Base de datos:</strong> PostgreSQL en Supabase, con seguridad por filas.</p>
     <ul class="tags" aria-label="Tecnologías"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>CameraX</li><li>ML Kit</li><li>Supabase Auth</li><li>PostgreSQL</li><li>Row Level Security</li><li>Lottie</li></ul>
+  </article>
+
+  <article class="panel" style="margin-top:1.2rem">
+    <h3>Panel de administración con roles de staff</h3>
+    <p class="meta">Prácticas en Cosmo Media · 2026 · PHP · Symfony · Odoo · MySQL · Docker</p>
+    <p>Panel de administración para la gestión interna de la empresa, con distintos roles de staff, centrado en la información de los clientes. Se conecta a Odoo (el ERP de la empresa): configuré el webhook entre Odoo y la aplicación, recibo sus datos y los convierto en objetos de la aplicación (proyectos de los clientes, productos, facturas…) para consultarlos y gestionarlos desde un único panel.</p>
+    <p><strong>Base de datos:</strong> MySQL, en un entorno Docker.</p>
+    <ul class="tags" aria-label="Tecnologías"><li>PHP</li><li>Symfony</li><li>Odoo</li><li>MySQL</li><li>Docker</li></ul>
   </article>
 </div></section>
 
-<section id="experiencia">s<div class="wrap">
+<section id="experiencia"><div class="wrap">
   <p class="label">02 // Experiencia y formación</p>
   <h2>Prácticas en un equipo de desarrollo web y ERP.</h2>
   <article class="panel job">
     <h3>Desarrolladora en prácticas · Cosmo Media</h3>
     <p class="meta">Sept. – dic. 2026 · Valladolid</p>
-    <p>Backend con PHP y Symfony, e integración y personalización entre Symfony y Odoo.</p>
+    <p>Backend con PHP y Symfony, e integración y personalización entre Symfony y Odoo (el ERP de gestión de la empresa).</p>
     <ul>
-      <li>Desarrollé una aplicación CRUD diseñada para escalar y gestionar múltiples tipos de objetos.</li>
-      <li>Trabajé en integraciones con servicios externos mediante webhooks y tareas cron.</li>
-      <li>Usé Docker para mantener un entorno local consistente y reproducible.</li>
+      <li>Desarrollé un panel de administración con roles de staff para la gestión interna de la empresa, centrado en los clientes: consume datos de Odoo (proyectos de clientes, productos, facturas…) y los transforma en objetos de la aplicación para gestionarlos desde el panel.</li>
+      <li>Configuré el webhook entre Odoo y la aplicación y trabajé en integraciones con servicios externos mediante webhooks y tareas cron.</li>
+      <li>Usé Docker con MySQL para mantener un entorno local consistente y reproducible.</li>
       <li>Participé en el análisis de requisitos y en los despliegues.</li>
       <li>Colaboré a diario con Git y Jira siguiendo el flujo del equipo.</li>
     </ul>
@@ -149,12 +159,12 @@ footer.end .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1
 <section id="stack"><div class="wrap">
   <p class="label">03 // Stack</p>
   <h2>Herramientas con las que trabajo.</h2>
-  <div class="term" id="term" role="img" aria-label="Stack: móvil con Kotlin, Java, Android y Jetpack Compose; backend con PHP, Symfony, Odoo, SQL y PostgreSQL; herramientas con Docker, Git, Jira, Linux y Supabase.">
+  <div class="term" id="term" role="img" aria-label="Stack: móvil con Kotlin, Java, Android y Jetpack Compose; backend con PHP, Symfony, Odoo, SQL, MySQL, Oracle y PostgreSQL; herramientas con Docker, Git, Jira, Linux y Supabase.">
     <div class="term-bar"><i></i><i></i><i></i><span>terminal</span></div>
     <pre aria-hidden="true"><code><span class="ln"><b class="g">eliana@portfolio</b><b class="p">:</b><b class="o">~</b><b class="p">$</b> <span id="cmd">stack --list</span></span>
 <span class="ln"> </span>
 <span class="ln"><b class="g">movil         </b><b class="t">Kotlin · Java · Android · Jetpack Compose</b></span>
-<span class="ln"><b class="g">backend       </b><b class="t">PHP · Symfony · Odoo · SQL · PostgreSQL</b></span>
+<span class="ln"><b class="g">backend       </b><b class="t">PHP · Symfony · Odoo · SQL · MySQL · Oracle · PostgreSQL</b></span>
 <span class="ln"><b class="g">herramientas  </b><b class="t">Docker · Git · Jira · Linux · Supabase</b></span>
 <span class="ln"> </span>
 <span class="ln"><b class="g">eliana@portfolio</b><b class="p">:</b><b class="o">~</b><b class="p">$</b> <b class="cur2">█</b></span></code></pre>
